@@ -1,2 +1,2 @@
 # 360-base-turntable
-fun
+for fun and for learning 
